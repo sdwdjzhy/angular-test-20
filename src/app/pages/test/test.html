@@ -1,0 +1,11 @@
+<nz-select [(ngModel)]="value" style="width: 200px">
+    @for (item of list; track item.id) {
+    <ir-option [nzValue]="item.id" [nzLabel]="item.text"> </ir-option>
+    }
+</nz-select>
+<div></div>
+<nz-select [(ngModel)]="value" style="width: 200px">
+    @for (item of list; track item.id) {
+    <nz-option [nzValue]="item.id" [nzLabel]="item.text"> </nz-option>
+    }
+</nz-select>

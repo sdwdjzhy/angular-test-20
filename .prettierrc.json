@@ -1,0 +1,11 @@
+{
+    "printWidth": 180,
+    "tabWidth": 4,
+    "trailingComma": "all",
+    "bracketSameLine": false,
+    "arrowParens": "always",
+    "htmlWhitespaceSensitivity": "css",
+    "endOfLine": "lf",
+    "quoteProps": "as-needed",
+    "singleQuote": false
+}
